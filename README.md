@@ -57,7 +57,7 @@ A continuación, se muestra el certificado obtenido al culminar el reto:
 
 ## Colaboración y Desarrollo
 
-El proyecto está abierto a contribuciones de la comunidad. Si deseas participar o reportar algún problema, puedes visitar el repositorio oficial en GitHub del usuario [@2A2G](https://github.com/2A2G).
+El proyecto está abierto a contribuciones de la comunidad. Si deseas participar o reportar algún problema, puedes visitar el repositorio oficial en GitHub del usuario [@aldairg-dev](https://github.com/aldairg-dev).
 
 ---
 
